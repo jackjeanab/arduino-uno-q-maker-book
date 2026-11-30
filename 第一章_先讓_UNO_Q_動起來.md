@@ -50,11 +50,11 @@ UNO Q 有兩種適合初次上手的方式：
 
 電源與連接方式請依 [UNO Q 使用手冊](https://docs.arduino.cc/tutorials/uno-q/user-manual/)確認。若使用轉接器或 USB Hub，也要確認其供電能力與連接方式適合你的設備。
 
-<img src="./書籍圖片/第一章/UNO-Q筆電連接-透明水彩.png" alt="筆電以 USB 資料線連接 Arduino UNO Q 的水彩示意圖" width="600">
+<img src="./書籍圖片/第一章/UNO-Q筆電連接-透明水彩.png" alt="筆電以 USB 資料線連接 Arduino UNO Q 的水彩示意圖" width="800">
 
 *圖 1-1　PC Hosted 模式：筆電與 UNO Q 的連接示意。*
 
-<img src="./書籍圖片/第一章/圖1-2-SBC水彩-透明.png" alt="SBC 模式的 UNO Q、螢幕、鍵盤、滑鼠、多埠轉接器與電源配置" width="600">
+<img src="./書籍圖片/第一章/圖1-2-SBC水彩-透明.png" alt="SBC 模式的 UNO Q、螢幕、鍵盤、滑鼠、多埠轉接器與電源配置" width="800">
 
 *圖 1-2　SBC 模式的設備配置示意：透過支援外部供電的 USB-C 多埠轉接器，連接 UNO Q、螢幕、鍵盤、滑鼠與電源。圖中介面位置及板子外觀為示意；實際轉接器的連接埠配置請依產品說明確認。*
 
@@ -95,11 +95,11 @@ Arduino App Lab 是本書主要使用的開發環境。你可以在其中瀏覽�
 
 如果 LED 規律地亮起、熄滅，第一個 App 就運作了。恭喜你，已經讓 UNO Q 執行自己的第一個練習。
 
-<img src="./書籍圖片/第一章/圖1-3-App-Lab-Run-Console.png" alt="Arduino App Lab 的 Run 按鈕及 Console 區域" width="600">
+<img src="./書籍圖片/第一章/圖1-3-App-Lab-Run-Console.png" alt="Arduino App Lab 的 Run 按鈕及 Console 區域" width="800">
 
 *圖 1-3　Arduino App Lab 0.12.0 畫面：① Run 按鈕；App 執行時同一位置會顯示 Stop。② Console 區域，用來查看建置及執行訊息。此截圖顯示的是尚未執行的狀態。*
 
-<img src="./書籍圖片/第一章/圖1-4-板載燈號與日誌.png" alt="UNO Q 板載燈號與 App Lab 啟動紀錄" width="600">
+<img src="./書籍圖片/第一章/圖1-4-板載燈號與日誌.png" alt="UNO Q 板載燈號與 App Lab 啟動紀錄" width="800">
 
 *圖 1-4　板載 LED 與日誌對照：畫面中的 `App started` 顯示 App 已啟動，板子右上方的紅色 LED 當時亮起。單張照片只能顯示這一瞬間；請再持續觀察，確認 LED 是否規律閃爍。*
 
@@ -140,7 +140,7 @@ Arduino App Lab 是本書主要使用的開發環境。你可以在其中瀏覽�
 
 此功能需要先設定受支援的代理，以及相應的帳號或模型供應者。功能、網路要求和費用可能隨選擇與版本改變；設定前請查看 [App Lab 設定說明](https://docs.arduino.cc/software/app-lab/configure/settings/)和[開發 App 說明](https://docs.arduino.cc/software/app-lab/apps/develop-apps/)。沒有設定代理，也可以繼續完成本章。
 
-<img src="./書籍圖片/第一章/圖1-5-Agent-panel.png" alt="Arduino App Lab 中的程式編輯器、Console 與 Agent panel" width="600">
+<img src="./書籍圖片/第一章/圖1-5-Agent-panel.png" alt="Arduino App Lab 中的程式編輯器、Console 與 Agent panel" width="800">
 
 *圖 1-5　Arduino App Lab 0.12.0 的 Agent panel 範例：右側是與代理對話的區域，左側可同時查看程式與 Console。*
 
