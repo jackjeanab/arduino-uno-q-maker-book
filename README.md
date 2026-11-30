@@ -11,10 +11,11 @@
 
 ## 參考資料
 
-- [書籍圖片](./書籍圖片/)
+- [Arduino UNO Q 官方入門](https://www.arduino.cc/en/uno-q/)：認識開發板與 App Lab。
+- [UNO Q 使用手冊](https://docs.arduino.cc/tutorials/uno-q/user-manual/)：硬體、供電、設定及 Bridge 通訊。
+- [Arduino App Lab 文件](https://docs.arduino.cc/software/app-lab/)：開發環境、App 與 Bricks 使用指南。
+- [Arduino App Lab 官方範例](https://github.com/arduino/app-bricks-examples)：App 與 Bricks 範例程式。
+- [Arduino 自訂 AI 模型教學](https://docs.arduino.cc/tutorials/uno-q/custom-ai-models)：資料蒐集、模型訓練與部署。
+- [Edge Impulse：在 App Lab 部署模型](https://docs.edgeimpulse.com/hardware/deployments/run-arduino-app-lab)：將模型部署至 UNO Q。
+- [Arduino UNO Q Hands-On Tutorials](https://mjrovai.github.io/ARDUINO-UNO-Q/)：UNO Q 影像辨識、物件偵測與 Edge AI 實作教材。
 
-## 使用說明
-
-在支援 Markdown 的工具中開啟書稿及預覽，可閱讀文字與插圖。圖片中的電路板是概念插畫；接線、供電與軟體設定請以書中連結的 Arduino 官方文件及實際設備為準。
-
-目前範例與完整學習路徑尚未在實體 UNO Q 上驗證；圖片、第三方程式與資料集的出版及散布權限也須逐項確認。書稿會隨實測與軟體版本更新。
