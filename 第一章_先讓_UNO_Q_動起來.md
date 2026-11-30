@@ -51,7 +51,13 @@ Arduino App Lab 是本書主要使用的開發環境。你可以在其中瀏覽�
 
 如果 LED 規律地亮起、熄滅，第一個 App 就運作了。恭喜你，這個小動作已經讓電腦、板子和程式一起工作。
 
-> 圖 1-2 預留：範例入口、Run／Stop 和 Console 位置；圖 1-3 預留：板載 LED 與日誌對照。畫面需依實測版本製作。
+![Arduino App Lab 的 Run 按鈕及 Console 區域](./書籍圖片/第一章/圖1-2-App-Lab-Run-Console.png)
+
+*圖 1-2　Arduino App Lab 0.12.0 畫面：① Run 按鈕；App 執行時同一位置會顯示 Stop。② Console 區域，用來查看建置及執行訊息。此截圖顯示的是尚未執行的狀態。*
+
+![UNO Q 板載燈號與 App Lab 啟動紀錄](./書籍圖片/第一章/圖1-3-板載燈號與日誌.png)
+
+*圖 1-3　板載 LED 與日誌對照：畫面中的 `App started` 顯示 App 已啟動，板子右上方的紅色 LED 當時亮起。單張照片只能顯示這一瞬間；請再持續觀察，確認 LED 是否規律閃爍。*
 
 ## 1.4 做一份自己的 App
 
@@ -89,6 +95,10 @@ Arduino App Lab 是本書主要使用的開發環境。你可以在其中瀏覽�
 完成手動操作後，如果你想知道程式為什麼這樣運作，可以試用 App Lab 的 Agent mode。它是開發時的助手，可以協助解釋程式；這和之後作品中執行影像或聲音辨識的模型，是不同的用途。
 
 此功能需要先設定受支援的代理，以及相應的帳號或模型供應者。功能、網路要求和費用可能隨選擇與版本改變；設定前請查看 [App Lab 設定說明](https://docs.arduino.cc/software/app-lab/configure/settings/)和[開發 App 說明](https://docs.arduino.cc/software/app-lab/apps/develop-apps/)。沒有設定代理，也可以繼續完成本章。
+
+![Arduino App Lab 中的程式編輯器、Console 與 Agent panel](./書籍圖片/第一章/圖1-4-Agent-panel.png)
+
+*圖 1-4　Arduino App Lab 0.12.0 的 Agent panel 範例：右側是與代理對話的區域，左側可同時查看程式與 Console。*
 
 1. 保留一份目前可以正常執行的 App 副本。
 2. 開啟你的 `python/main.py`。在 Windows 或 Linux 按 `Ctrl+L`，macOS 按 `⌘L`，開啟 Agent panel。
